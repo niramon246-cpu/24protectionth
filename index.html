@@ -326,7 +326,20 @@ box-shadow:0 5px 15px rgba(0,0,0,0.08);
     margin: 0;
     color: #465467;
     line-height: 1.5;
-}.footer-cta{
+}
+/* Assets grid layout only */
+#assets .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+    #assets .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer-cta{
+
     text-align:center;
     background:#FAF8F2;
     color:#465467;
