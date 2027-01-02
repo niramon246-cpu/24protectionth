@@ -292,8 +292,41 @@ background:#f8fafc;
 border-radius:12px;
 box-shadow:0 5px 15px rgba(0,0,0,0.08);
 }
+/* Assets Cards */
+.asset-card {
+    display: flex;
+    align-items: stretch;
+    padding: 0;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 14px;
+}
 
-.footer-cta{
+.asset-card-image {
+    width: 48%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.asset-card-content {
+    width: 52%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.asset-card-content h3 {
+    margin: 0 0 12px;
+    color: #303238;
+}
+
+.asset-card-content p {
+    margin: 0;
+    color: #465467;
+    line-height: 1.5;
+}.footer-cta{
     text-align:center;
     background:#FAF8F2;
     color:#465467;
@@ -459,29 +492,68 @@ Few measure the true cost of failure.
 
 <div class="cards">
 
-<div class="card">
-    <h3>Buildings & Everyday Infrastructure</h3>
-    <p>Condominiums, offices, hospitals, hotels and public buildings.</p>
+<div class="card asset-card">
+    <img
+        src="images/assets/assets-buildings.png"
+        alt="Buildings and everyday infrastructure"
+        class="asset-card-image"
+    >
+
+    <div class="asset-card-content">
+        <h3>Buildings & Everyday Infrastructure</h3>
+        <p>Condominiums, offices, hospitals, hotels and public buildings.</p>
+    </div>
+</div>
+<div class="card asset-card">
+    <img
+        src="images/assets/assets-water-wastewater.png"
+        alt="Water and wastewater infrastructure"
+        class="asset-card-image"
+    >
+
+    <div class="asset-card-content">
+        <h3>Water & Wastewater Infrastructure</h3>
+        <p>Water supply systems, pipelines, pumping stations and treatment facilities.</p>
+    </div>
 </div>
 
-<div class="card">
-    <h3>Water & Wastewater Infrastructure</h3>
-    <p>Water supply systems, pipelines, pumping stations and treatment facilities.</p>
+<div class="card asset-card">
+    <img
+        src="images/assets/assets-marine-coastal.png"
+        alt="Marine and coastal infrastructure"
+        class="asset-card-image"
+    >
+
+    <div class="asset-card-content">
+        <h3>Marine & Coastal Infrastructure</h3>
+        <p>Piers, jetties, ports and coastal structures.</p>
+    </div>
 </div>
 
-<div class="card">
-    <h3>Marine & Coastal Infrastructure</h3>
-    <p>Piers, jetties, ports and coastal structures.</p>
+<div class="card asset-card">
+    <img
+        src="images/assets/assets-industrial-energy.png"
+        alt="Industrial and energy facilities"
+        class="asset-card-image"
+    >
+
+    <div class="asset-card-content">
+        <h3>Industrial & Energy Facilities</h3>
+        <p>Industrial utilities, process systems, storage facilities and energy assets.</p>
+    </div>
 </div>
 
-<div class="card">
-    <h3>Industrial & Energy Facilities</h3>
-    <p>Industrial utilities, process systems, storage facilities and energy assets.</p>
-</div>
+<div class="card asset-card">
+    <img
+        src="images/assets/assets-pipelines-underground.png"
+        alt="Pipelines and underground assets"
+        class="asset-card-image"
+    >
 
-<div class="card">
-    <h3>Pipelines & Underground Assets</h3>
-    <p>Buried pipelines, underground metallic structures and related infrastructure.</p>
+    <div class="asset-card-content">
+        <h3>Pipelines & Underground Assets</h3>
+        <p>Buried pipelines, underground metallic structures and related infrastructure.</p>
+    </div>
 </div>
 
 </div>
